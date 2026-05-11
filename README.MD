@@ -1,27 +1,39 @@
 # Asteroids
+
 ![Java Version](https://img.shields.io/badge/java-21-blue)
 ![JavaFX](https://img.shields.io/badge/JavaFX-%E2%9C%94-green)
 
 ![Game Screenshot](assets/homepage.jpeg)
 
-## 👾 Description
-Simple arcade game built with Java and JavaFX. The game is packaged using `jpackage` into a native `.pkg` installer for macOS, allowing you to install and run it just like any other desktop application — **no need to install Java or JavaFX separately**.
+## 👾 Overview
+
+Asteroids is an arcade-style game built with Java and JavaFX, featuring
+responsive controls and smooth animations. The game is packaged with
+`jpackage` as a native macOS `.pkg` installer, allowing users to install and
+run it like any other desktop application — **no need to install Java or JavaFX
+separately**.
 
 ## 🎮 Features
+
 - Classic arcade-style gameplay
-- JavaFX-based GUI and animation
+- JavaFX-based GUI and animations
 - Native macOS `.pkg` installer
 - No external dependencies for users
-- Built with Maven for easy development and packaging
+- Built with Maven for easy development
 
 ## 📦 Installation
-1. **Download the installer**  
-   Go to the [Releases](https://github.com/joherrer/asteroids/releases) page and download the latest `.pkg` installer for macOS.
 
-2. **Install the game**  
+1. **Download the installer**
+
+   Go to the [Releases](https://github.com/joherrer/asteroids/releases) page
+   and download the latest `.pkg` installer for macOS.
+
+2. **Install the game**
+
    Double-click the `.pkg` file to install the game like any other macOS app.
 
-3. **Play!**  
+3. **Play!**
+
    Launch "Asteroids" from your Applications folder.
 
 No need to install Java or JavaFX — everything is bundled.
@@ -29,12 +41,14 @@ No need to install Java or JavaFX — everything is bundled.
 ## 🛠 Development Setup
 
 ### Prerequisites
+
 - JDK 21+
 - Maven
 - JavaFX SDK
 - JavaFX jmods
 
 ### Installation
+
 1. Clone the repository:
 
     ```bash
@@ -81,7 +95,11 @@ No need to install Java or JavaFX — everything is bundled.
     ```
 
 ## 🤝 Contributions
-The game is not a final version. If you're a developer and want to modify and improve the game, please contact me before forking the repository, and submit a pull request with your improvements.
+
+The game is not a final version. If you're a developer and want to collaborate
+to help improve the game, please contact me before forking the repository, and
+feel free to submit a pull request with your contributions.
 
 ## 📝 License
+
 Copyright (c) 2025 Jose Herrera. All rights reserved.

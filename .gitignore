@@ -19,3 +19,6 @@ releases/
 # IDEs and project files
 .idea/
 .vscode/
+
+# macOS files
+.DS_Store
